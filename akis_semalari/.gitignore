@@ -1,6 +1,0 @@
-# HyperFrames cache and local temp
-.hyperframes/
-node_modules/
-__pycache__/
-*.pyc
-.DS_Store
