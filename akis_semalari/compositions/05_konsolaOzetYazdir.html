@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="tr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <title>konsolaOzetYazdir() - HyperFrames Akış Şeması</title>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+    <style>
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body {
+        width: 1080px;
+        height: 1920px;
+        overflow: hidden;
+        background: #0b1120;
+      }
+      #root {
+        position: relative;
+        width: 1080px;
+        height: 1920px;
+        background: #0b1120;
+      }
+      .clip {
+        position: absolute;
+        inset: 0;
+        width: 1080px;
+        height: 1920px;
+      }
+      svg {
+        display: block;
+        width: 1080px;
+        height: 1920px;
+      }
+    </style>
+  </head>
+  <body>
+    <div
+      id="root"
+      data-composition-id="fn-konsolaOzetYazdir"
+      data-start="0"
+      data-duration="5.0"
+      data-width="1080"
+      data-height="1920"
+    >
+      <div id="fn-konsolaOzetYazdir-stage" class="clip" data-start="0" data-duration="5.0" data-track-index="0">
+        <svg viewBox="0 0 1080 1920" xmlns="http://www.w3.org/2000/svg">
+          
+        <defs>
+          <pattern id="dotgrid" width="32" height="32" patternUnits="userSpaceOnUse">
+            <circle cx="1.5" cy="1.5" r="1.2" fill="#1e293b"/>
+          </pattern>
+          <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%">
+            <feDropShadow dx="0" dy="5" stdDeviation="6" flood-color="#020617" flood-opacity="0.55"/>
+          </filter>
+          <marker id="arrow-slate" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+            <path d="M 0 1 L 11 6 L 0 11 z" fill="#64748b"/>
+          </marker>
+          <marker id="arrow-green" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+            <path d="M 0 1 L 11 6 L 0 11 z" fill="#22c55e"/>
+          </marker>
+          <marker id="arrow-red" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+            <path d="M 0 1 L 11 6 L 0 11 z" fill="#f43f5e"/>
+          </marker>
+          <marker id="arrow-blue" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+            <path d="M 0 1 L 11 6 L 0 11 z" fill="#60a5fa"/>
+          </marker>
+        </defs>
+        
+          <rect x="0" y="0" width="1080" height="1920" fill="#0b1120"/>
+          <rect x="0" y="146" width="1080" height="1774" fill="url(#dotgrid)"/>
+          <g id="header-group">
+        <rect x="0" y="0" width="1080" height="146" fill="#0f172a"/>
+        <line x1="0" y1="146" x2="1080" y2="146" stroke="#38bdf8" stroke-width="3"/>
+        <rect x="40" y="24" width="118" height="32" rx="16" fill="#0c4a6e" stroke="#38bdf8" stroke-width="1.8"/>
+        <text x="99" y="40" fill="#e0f2fe" font-family="'Cascadia Code', Consolas, monospace" font-size="14.5" font-weight="700" text-anchor="middle" dominant-baseline="central">FONKSİYON 5/6</text>
+        <text x="176" y="40" fill="#94a3b8" font-family="'Cascadia Code', Consolas, monospace" font-size="14.5" dominant-baseline="central">burs_takip.c  •  Satır 212–238</text>
+        <text x="40" y="84" fill="#f1f5f9" font-family="'Segoe UI', Arial, sans-serif" font-size="33" font-weight="800" dominant-baseline="central">konsolaOzetYazdir()</text>
+        <text x="40" y="120" fill="#7dd3fc" font-family="'Cascadia Code', Consolas, monospace" font-size="15.5" font-weight="600" dominant-baseline="central">void konsolaOzetYazdir(bursSayisi, verilenSayisi, *almayanListesi, almayanSayisi, toplam)</text>
+        </g>
+          <g id="extras-group"></g>
+          <g id="edges-group"><path id="edge_12" class="hf-edge" d="M 415.0 244.0 L 415.0 307.0" fill="none" stroke="#64748b" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow-slate)"/>
+<path id="edge_13" class="hf-edge" d="M 415.0 403.0 L 415.0 466.0" fill="none" stroke="#64748b" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow-slate)"/>
+<path id="edge_14" class="hf-edge" d="M 415.0 534.0 L 415.0 598.0" fill="none" stroke="#64748b" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow-slate)"/>
+<path id="edge_15" class="hf-edge" d="M 585.0 665.0 L 705.0 665.0" fill="none" stroke="#22c55e" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow-green)"/>
+<path id="edge_17" class="hf-edge" d="M 855.0 709.0 L 855.0 1495.0 L 665.0 1495.0" fill="none" stroke="#22c55e" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow-green)"/>
+<path id="edge_18" class="hf-edge" d="M 415.0 732.0 L 415.0 808.0" fill="none" stroke="#f43f5e" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow-red)"/>
+<path id="edge_20" class="hf-edge" d="M 415.0 872.0 L 415.0 929.0" fill="none" stroke="#64748b" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow-slate)"/>
+<path id="edge_21" class="hf-edge" d="M 610.0 995.0 L 735.0 995.0 L 735.0 1465.0 L 665.0 1465.0" fill="none" stroke="#94a3b8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow-slate)"/>
+<path id="edge_23" class="hf-edge" d="M 415.0 1061.0 L 415.0 1138.0" fill="none" stroke="#22c55e" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow-green)"/>
+<path id="edge_25" class="hf-edge" d="M 415.0 1212.0 L 415.0 1275.0" fill="none" stroke="#64748b" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow-slate)"/>
+<path id="edge_26" class="hf-edge" d="M 265.0 1305.0 L 96.0 1305.0 L 96.0 995.0 L 220.0 995.0" fill="none" stroke="#60a5fa" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow-blue)" stroke-dasharray="9 6"/>
+<path id="edge_28" class="hf-edge" d="M 415.0 1542.0 L 415.0 1634.0" fill="none" stroke="#64748b" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow-slate)"/></g>
+          <g id="nodes-group"><g id="node_1" class="hf-node"><rect x="285.0" y="186.0" width="260.0" height="58.0" rx="29.0" ry="29.0" fill="#064e3b" stroke="#10b981" stroke-width="3.2" filter="url(#shadow)"/><text x="415.0" y="215.0" fill="#f1f5f9" font-family="'Segoe UI', 'Inter', Arial, sans-serif" font-size="20" font-weight="700" text-anchor="middle" dominant-baseline="central">BAŞLA</text></g>
+<g id="node_2" class="hf-node"><polygon points="192.0,307.0 682.0,307.0 638.0,403.0 148.0,403.0" fill="#422006" stroke="#f59e0b" stroke-width="2.8" stroke-linejoin="round" filter="url(#shadow)"/><text x="415.0" y="333.0" fill="#fef3c7" font-family="'Cascadia Code', 'Consolas', monospace" font-size="15" font-weight="600" text-anchor="middle" dominant-baseline="central">printf(&quot;BURS ODEME TAKIP PROGRAMI&quot;);</text>
+<text x="415.0" y="355.0" fill="#fef3c7" font-family="'Segoe UI', Arial, sans-serif" font-size="15" font-weight="600" text-anchor="middle" dominant-baseline="central">bursSayisi, verilenSayisi,</text>
+<text x="415.0" y="377.0" fill="#fef3c7" font-family="'Segoe UI', Arial, sans-serif" font-size="15" font-weight="600" text-anchor="middle" dominant-baseline="central">almayanSayisi ekrana yazdır</text></g>
+<g id="node_3" class="hf-node"><polygon points="217.0,466.0 657.0,466.0 613.0,534.0 173.0,534.0" fill="#422006" stroke="#f59e0b" stroke-width="2.8" stroke-linejoin="round" filter="url(#shadow)"/><text x="415.0" y="500.0" fill="#fef3c7" font-family="'Cascadia Code', 'Consolas', monospace" font-size="15" font-weight="600" text-anchor="middle" dominant-baseline="central">printf(&quot;Bursunu Almayan Ogrenciler:\n&quot;);</text></g>
+<g id="node_4" class="hf-node"><polygon points="415.0,598.0 585.0,665.0 415.0,732.0 245.0,665.0" fill="#3b0764" stroke="#a855f7" stroke-width="2.8" stroke-linejoin="round" filter="url(#shadow)"/><text x="415.0" y="665.0" fill="#f3e8ff" font-family="'Cascadia Code', 'Consolas', monospace" font-size="16.5" font-weight="600" text-anchor="middle" dominant-baseline="central">almayanSayisi == 0 ?</text></g>
+<g id="node_5" class="hf-node"><polygon points="727.0,621.0 1027.0,621.0 983.0,709.0 683.0,709.0" fill="#422006" stroke="#f59e0b" stroke-width="2.8" stroke-linejoin="round" filter="url(#shadow)"/><text x="855.0" y="654.5" fill="#fef3c7" font-family="'Cascadia Code', 'Consolas', monospace" font-size="14" font-weight="600" text-anchor="middle" dominant-baseline="central">printf(&quot;Tum ogrencilere</text>
+<text x="855.0" y="675.5" fill="#fef3c7" font-family="'Cascadia Code', 'Consolas', monospace" font-size="14" font-weight="600" text-anchor="middle" dominant-baseline="central">burs odemesi yapilmistir.&quot;);</text></g>
+<g id="node_6" class="hf-node"><rect x="235.0" y="808.0" width="360.0" height="64.0" rx="10" ry="10" fill="#172554" stroke="#3b82f6" stroke-width="2.8" filter="url(#shadow)"/><text x="415.0" y="840.0" fill="#f1f5f9" font-family="'Cascadia Code', 'Consolas', monospace" font-size="15.5" font-weight="500" text-anchor="middle" dominant-baseline="central">const Ogrenci *p = almayanListesi;</text></g>
+<g id="node_7" class="hf-node"><polygon points="415.0,929.0 610.0,995.0 415.0,1061.0 220.0,995.0" fill="#3b0764" stroke="#a855f7" stroke-width="2.8" stroke-linejoin="round" filter="url(#shadow)"/><text x="415.0" y="984.0" fill="#f3e8ff" font-family="'Cascadia Code', 'Consolas', monospace" font-size="16" font-weight="600" text-anchor="middle" dominant-baseline="central">p &lt; almayanListesi</text>
+<text x="415.0" y="1006.0" fill="#f3e8ff" font-family="'Cascadia Code', 'Consolas', monospace" font-size="16" font-weight="600" text-anchor="middle" dominant-baseline="central">+ almayanSayisi ?</text></g>
+<g id="node_8" class="hf-node"><polygon points="217.0,1138.0 657.0,1138.0 613.0,1212.0 173.0,1212.0" fill="#422006" stroke="#f59e0b" stroke-width="2.8" stroke-linejoin="round" filter="url(#shadow)"/><text x="415.0" y="1163.8" fill="#fef3c7" font-family="'Cascadia Code', 'Consolas', monospace" font-size="15.5" font-weight="600" text-anchor="middle" dominant-baseline="central">printf(&quot;  %s  %8.2f TL\n&quot;,</text>
+<text x="415.0" y="1186.2" fill="#fef3c7" font-family="'Cascadia Code', 'Consolas', monospace" font-size="15.5" font-weight="600" text-anchor="middle" dominant-baseline="central">p-&gt;tc, p-&gt;miktar);</text></g>
+<g id="node_9" class="hf-node"><rect x="265.0" y="1275.0" width="300.0" height="60.0" rx="10" ry="10" fill="#172554" stroke="#3b82f6" stroke-width="2.8" filter="url(#shadow)"/><text x="415.0" y="1305.0" fill="#f1f5f9" font-family="'Segoe UI', Arial, sans-serif" font-size="16" font-weight="600" text-anchor="middle" dominant-baseline="central">p++;  (Sonraki kayıt)</text></g>
+<g id="node_10" class="hf-node"><polygon points="187.0,1448.0 687.0,1448.0 643.0,1542.0 143.0,1542.0" fill="#422006" stroke="#f59e0b" stroke-width="2.8" stroke-linejoin="round" filter="url(#shadow)"/><text x="415.0" y="1473.0" fill="#fef3c7" font-family="'Cascadia Code', 'Consolas', monospace" font-size="15" font-weight="600" text-anchor="middle" dominant-baseline="central">printf(&quot;Toplam Alinmayan Burs : %.2f TL&quot;,</text>
+<text x="415.0" y="1495.0" fill="#fef3c7" font-family="'Cascadia Code', 'Consolas', monospace" font-size="15" font-weight="600" text-anchor="middle" dominant-baseline="central">toplamAlinmayan);</text>
+<text x="415.0" y="1517.0" fill="#fef3c7" font-family="'Segoe UI', Arial, sans-serif" font-size="15" font-weight="600" text-anchor="middle" dominant-baseline="central">almayan.txt kayıt mesajını yazdır</text></g>
+<g id="node_11" class="hf-node"><rect x="270.0" y="1634.0" width="290.0" height="62.0" rx="31.0" ry="31.0" fill="#14532d" stroke="#22c55e" stroke-width="3.2" filter="url(#shadow)"/><text x="415.0" y="1665.0" fill="#f1f5f9" font-family="'Segoe UI', 'Inter', Arial, sans-serif" font-size="18.5" font-weight="700" text-anchor="middle" dominant-baseline="central">BİTİR (void dönüş)</text></g></g>
+          <g id="badges-group"><g id="badge_16" class="hf-badge"><rect x="616.4" y="651.5" width="57.2" height="27.0" rx="7" ry="7" fill="#0f172a" stroke="#22c55e" stroke-width="2"/><text x="645.0" y="665.0" fill="#22c55e" font-family="'Segoe UI', Arial, sans-serif" font-size="14.5" font-weight="700" text-anchor="middle" dominant-baseline="central">Evet</text></g>
+<g id="badge_19" class="hf-badge"><rect x="381.5" y="756.5" width="67.0" height="27.0" rx="7" ry="7" fill="#0f172a" stroke="#f43f5e" stroke-width="2"/><text x="415.0" y="770.0" fill="#f43f5e" font-family="'Segoe UI', Arial, sans-serif" font-size="14.5" font-weight="700" text-anchor="middle" dominant-baseline="central">Hayır</text></g>
+<g id="badge_22" class="hf-badge"><rect x="605.3" y="981.5" width="145.4" height="27.0" rx="7" ry="7" fill="#0f172a" stroke="#f1f5f9" stroke-width="2"/><text x="678.0" y="995.0" fill="#f1f5f9" font-family="'Segoe UI', Arial, sans-serif" font-size="14.5" font-weight="700" text-anchor="middle" dominant-baseline="central">Hayır (Bitti)</text></g>
+<g id="badge_24" class="hf-badge"><rect x="386.4" y="1086.5" width="57.2" height="27.0" rx="7" ry="7" fill="#0f172a" stroke="#22c55e" stroke-width="2"/><text x="415.0" y="1100.0" fill="#22c55e" font-family="'Segoe UI', Arial, sans-serif" font-size="14.5" font-weight="700" text-anchor="middle" dominant-baseline="central">Evet</text></g>
+<g id="badge_27" class="hf-badge"><rect x="62.5" y="1136.5" width="67.0" height="27.0" rx="7" ry="7" fill="#0f172a" stroke="#60a5fa" stroke-width="2"/><text x="96.0" y="1150.0" fill="#60a5fa" font-family="'Segoe UI', Arial, sans-serif" font-size="14.5" font-weight="700" text-anchor="middle" dominant-baseline="central">Döngü</text></g></g>
+          <g id="legend-group">
+        <rect x="36" y="1802" width="1008" height="90" rx="14" fill="#0f172a" stroke="#334155" stroke-width="2"/>
+        <text x="64" y="1828" fill="#94a3b8" font-family="'Segoe UI', Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="1.2">ISO 5807 SEMBOL AÇIKLAMASI  •  Program özetinin ve almayan listesinin konsola yazdırılması</text>
+
+        <rect x="64" y="1844" width="44" height="24" rx="12" fill="#064e3b" stroke="#10b981" stroke-width="2.2"/>
+        <text x="118" y="1856" fill="#f1f5f9" font-family="'Segoe UI', Arial, sans-serif" font-size="15" dominant-baseline="central">Başla / Dönüş</text>
+
+        <rect x="252" y="1844" width="44" height="24" rx="5" fill="#172554" stroke="#3b82f6" stroke-width="2.2"/>
+        <text x="306" y="1856" fill="#f1f5f9" font-family="'Segoe UI', Arial, sans-serif" font-size="15" dominant-baseline="central">İşlem</text>
+
+        <rect x="380" y="1844" width="48" height="24" rx="4" fill="#134e4a" stroke="#14b8a6" stroke-width="2.2"/>
+        <line x1="388" y1="1844" x2="388" y2="1868" stroke="#14b8a6" stroke-width="1.8"/>
+        <line x1="420" y1="1844" x2="420" y2="1868" stroke="#14b8a6" stroke-width="1.8"/>
+        <text x="438" y="1856" fill="#f1f5f9" font-family="'Segoe UI', Arial, sans-serif" font-size="15" dominant-baseline="central">Fonksiyon Çağrısı</text>
+
+        <polygon points="610,1844 654,1844 644,1868 600,1868" fill="#422006" stroke="#f59e0b" stroke-width="2.2"/>
+        <text x="664" y="1856" fill="#f1f5f9" font-family="'Segoe UI', Arial, sans-serif" font-size="15" dominant-baseline="central">Dosya / Ekran G/Ç</text>
+
+        <polygon points="846,1842 868,1856 846,1870 824,1856" fill="#3b0764" stroke="#a855f7" stroke-width="2.2"/>
+        <text x="878" y="1856" fill="#f1f5f9" font-family="'Segoe UI', Arial, sans-serif" font-size="15" dominant-baseline="central">Karar / Döngü</text>
+        </g>
+        </svg>
+      </div>
+    </div>
+    <script>
+      window.__timelines = window.__timelines || {};
+      const tl = gsap.timeline({ paused: true });
+      tl.fromTo("#header-group", { opacity: 0, y: -12 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, 0);
+      tl.fromTo("#legend-group", { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, 0.15);
+      tl.fromTo("#node_1", { opacity: 0, scale: 0.94, transformOrigin: "center center" }, { opacity: 1, scale: 1, duration: 0.28, ease: "power2.out" }, 0.25);
+      tl.fromTo("#node_2", { opacity: 0, scale: 0.94, transformOrigin: "center center" }, { opacity: 1, scale: 1, duration: 0.28, ease: "power2.out" }, 0.47);
+      tl.fromTo("#node_3", { opacity: 0, scale: 0.94, transformOrigin: "center center" }, { opacity: 1, scale: 1, duration: 0.28, ease: "power2.out" }, 0.69);
+      tl.fromTo("#node_4", { opacity: 0, scale: 0.94, transformOrigin: "center center" }, { opacity: 1, scale: 1, duration: 0.28, ease: "power2.out" }, 0.91);
+      tl.fromTo("#node_5", { opacity: 0, scale: 0.94, transformOrigin: "center center" }, { opacity: 1, scale: 1, duration: 0.28, ease: "power2.out" }, 1.13);
+      tl.fromTo("#node_6", { opacity: 0, scale: 0.94, transformOrigin: "center center" }, { opacity: 1, scale: 1, duration: 0.28, ease: "power2.out" }, 1.35);
+      tl.fromTo("#node_7", { opacity: 0, scale: 0.94, transformOrigin: "center center" }, { opacity: 1, scale: 1, duration: 0.28, ease: "power2.out" }, 1.57);
+      tl.fromTo("#node_8", { opacity: 0, scale: 0.94, transformOrigin: "center center" }, { opacity: 1, scale: 1, duration: 0.28, ease: "power2.out" }, 1.79);
+      tl.fromTo("#node_9", { opacity: 0, scale: 0.94, transformOrigin: "center center" }, { opacity: 1, scale: 1, duration: 0.28, ease: "power2.out" }, 2.01);
+      tl.fromTo("#node_10", { opacity: 0, scale: 0.94, transformOrigin: "center center" }, { opacity: 1, scale: 1, duration: 0.28, ease: "power2.out" }, 2.23);
+      tl.fromTo("#node_11", { opacity: 0, scale: 0.94, transformOrigin: "center center" }, { opacity: 1, scale: 1, duration: 0.28, ease: "power2.out" }, 2.45);
+      tl.fromTo("#edge_12", { opacity: 0 }, { opacity: 1, duration: 0.26, ease: "power1.out" }, 0.32);
+      tl.fromTo("#edge_13", { opacity: 0 }, { opacity: 1, duration: 0.26, ease: "power1.out" }, 0.54);
+      tl.fromTo("#edge_14", { opacity: 0 }, { opacity: 1, duration: 0.26, ease: "power1.out" }, 0.76);
+      tl.fromTo("#edge_15", { opacity: 0 }, { opacity: 1, duration: 0.26, ease: "power1.out" }, 0.98);
+      tl.fromTo("#edge_17", { opacity: 0 }, { opacity: 1, duration: 0.26, ease: "power1.out" }, 1.20);
+      tl.fromTo("#edge_18", { opacity: 0 }, { opacity: 1, duration: 0.26, ease: "power1.out" }, 1.42);
+      tl.fromTo("#edge_20", { opacity: 0 }, { opacity: 1, duration: 0.26, ease: "power1.out" }, 1.64);
+      tl.fromTo("#edge_21", { opacity: 0 }, { opacity: 1, duration: 0.26, ease: "power1.out" }, 1.86);
+      tl.fromTo("#edge_23", { opacity: 0 }, { opacity: 1, duration: 0.26, ease: "power1.out" }, 2.08);
+      tl.fromTo("#edge_25", { opacity: 0 }, { opacity: 1, duration: 0.26, ease: "power1.out" }, 2.30);
+      tl.fromTo("#edge_26", { opacity: 0 }, { opacity: 1, duration: 0.26, ease: "power1.out" }, 2.52);
+      tl.fromTo("#edge_28", { opacity: 0 }, { opacity: 1, duration: 0.26, ease: "power1.out" }, 2.52);
+      tl.fromTo("#badge_16", { opacity: 0, scale: 0.88, transformOrigin: "center center" }, { opacity: 1, scale: 1, duration: 0.22, ease: "power2.out" }, 0.40);
+      tl.fromTo("#badge_19", { opacity: 0, scale: 0.88, transformOrigin: "center center" }, { opacity: 1, scale: 1, duration: 0.22, ease: "power2.out" }, 0.62);
+      tl.fromTo("#badge_22", { opacity: 0, scale: 0.88, transformOrigin: "center center" }, { opacity: 1, scale: 1, duration: 0.22, ease: "power2.out" }, 0.84);
+      tl.fromTo("#badge_24", { opacity: 0, scale: 0.88, transformOrigin: "center center" }, { opacity: 1, scale: 1, duration: 0.22, ease: "power2.out" }, 1.06);
+      tl.fromTo("#badge_27", { opacity: 0, scale: 0.88, transformOrigin: "center center" }, { opacity: 1, scale: 1, duration: 0.22, ease: "power2.out" }, 1.28);
+      window.__timelines["fn-konsolaOzetYazdir"] = tl;
+      tl.seek(0);
+    </script>
+  </body>
+</html>
